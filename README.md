@@ -34,6 +34,7 @@ Build `0.49` publishes the proposal-based live Admin UI wired to the current ser
 
 ## Recent production server releases
 
+- **0.60 (2.0.9):** Launches the signed OTA updater outside the WinSW service process tree, so WinSW cannot kill the updater when it stops the server. Servers on 0.59 or earlier must install the full 0.60 setup installer once; their current OTA launcher is terminated during service stop.
 - **0.59 (2.0.8):** OTA test build for validating the streamed, retrying signed archive download from build `0.58`.
 - **0.58 (2.0.7):** Streams signed OTA archives to disk, raises the socket read timeout to five minutes, and retries a failed download once. Use the full 0.58 setup installer to apply this download fix to an existing server; the installed 0.56 updater cannot reliably fetch the large executable archive.
 - **0.57 (2.0.6):** OTA test build. Use it to validate the signed executable package and service restart path.
@@ -44,10 +45,10 @@ Build `0.49` publishes the proposal-based live Admin UI wired to the current ser
 
 ## Install and OTA test guide
 
-1. Confirm `http://127.0.0.1:3210/api/health` reports a healthy service at build `0.58`. Servers on build `0.56` or earlier should first install the full `PisoPulse Server Setup 0.58` installer to get the streamed-download timeout fix.
-2. Open Admin → Server OTA and select **Check again**. Confirm build `0.59` and its signed release files are shown.
-3. Select **Install update** once and allow the service to restart. Do not stop the service manually during the update.
-4. Wait for the admin page to reconnect, then confirm `/api/health` reports version `2.0.8`, build `0.59`, and a healthy service.
+1. For servers on build `0.59` or earlier, install the full `PisoPulse Server Setup 0.60` installer once. It includes the independent updater launch fix and preserves database and service configuration under `C:\ProgramData\PisoPulse\Server`.
+2. Open `http://127.0.0.1:3210/api/health` and confirm the service is healthy at version `2.0.9`, build `0.60`.
+3. On a later release with a higher build number, open Admin → Server OTA, select **Check again**, and install the signed package once. The updater now runs outside the WinSW-managed process tree before it stops the service.
+4. Wait for the admin page to reconnect, then confirm `/api/health` reports the target build and a healthy service.
 5. If the service remains stopped, run `Start-Service PisoPulseServer` in elevated PowerShell and inspect `C:\ProgramData\PisoPulse\Server\logs\server-update-worker.log` before retrying.
 
 Full setup installers are available in the repository's local build output. They preserve the database and service configuration under `C:\ProgramData\PisoPulse\Server`.
