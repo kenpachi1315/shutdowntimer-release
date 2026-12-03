@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "product_id": "piso-pulse-server",
-  "version": "2.0.9",
-  "build": "0.60",
-  "archive": "PisoPulseServer_0.60.zip",
-  "archive_size": 88012158,
-  "archive_sha256": "5ee23384b361c5816e6007895734b37998edea727296a418589abe07e4faaf01",
+  "version": "2.0.10",
+  "build": "0.61",
+  "archive": "PisoPulseServer_0.61.zip",
+  "archive_size": 88011507,
+  "archive_sha256": "67df1c23ae103acfe8166544a5ca399036161a458b8d2dc28f177a4f116ea985",
   "files": [
     {
       "path": "PisoPulseServer.exe",
       "size": 32346112,
-      "sha256": "6af4af345d43238d8360d3f9ace8e2a510c127f4409726d2c12430b3c360250d"
+      "sha256": "652f35c6e48085fab9e7ead20162c16221db72df7ebaafb5aaefdd1c4e999e3a"
     },
     {
       "path": "PisoPulseService.exe",
@@ -219,8 +219,8 @@
     },
     {
       "path": "production-build.json",
-      "size": 255,
-      "sha256": "986fca1d47b7e7cf8dd9e39a29265a970e82f05cfe64fb2b258b149ca2acc1ae"
+      "size": 256,
+      "sha256": "fed28cdf6cecc3e70dc6d2495e5e45e6645c9f2d64d444e1dfe59c975840116f"
     },
     {
       "path": "python3.dll",
@@ -273,5 +273,5 @@
       "sha256": "8d490ee97a415050e2e5154a67e4e12e7916c52ad8420a8ac5e26c43d88af7c9"
     }
   ],
-  "signature": "peqDMFCEfPng0eqtGHNsIW7KggCRzXpyxr/BxdBn6xa2Jlk8NMmEaicn3+vonrNgLoHboz9YNkYZYmINOavnBg=="
+  "signature": "kmbgmL5DW1sHWYe1wPJr9Uim86qD3VXGot8+UPZYjkcFV5U1Rg5mw7r4R7Yq/PQHYsjzyjnM/Toiq1hXoPs4BA=="
 }
