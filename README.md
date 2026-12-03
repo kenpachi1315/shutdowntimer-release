@@ -31,3 +31,19 @@ Build `0.48` adds Overall Sales, Per PC Sales, and Per Member Sales reports with
 
 
 Build `0.49` publishes the proposal-based live Admin UI wired to the current server APIs, including Overview, Workstations, Members, Transactions, Sales reports, Recordings, and management pages. Sales reports include Overall Sales, Per PC Sales, and Per Member Sales.
+
+## Recent production server releases
+
+- **0.55 (2.0.4):** Uses the server build number as the authoritative OTA ordering check. A stale or already-advanced server version string no longer rejects a higher server build.
+- **0.54 (2.0.3):** OTA test build.
+- **0.53 (2.0.2):** Retries service startup and confirms the Service Control Manager state during update and recovery.
+
+## Install and OTA test guide
+
+1. Confirm the server is healthy at `http://127.0.0.1:3210/api/health` and note its `build` value.
+2. Open Admin → Server OTA and select **Check again**. Confirm the latest build and release files are shown.
+3. Select **Install update** once and allow the server service to restart. Do not stop the service manually during the update.
+4. Wait for the admin page to reconnect, then confirm `/api/health` reports the target build and a healthy service.
+5. If the service remains stopped, run `Start-Service PisoPulseServer` in elevated PowerShell and inspect `C:\ProgramData\PisoPulse\Server\logs\server-update-worker.log` before retrying.
+
+Full setup installers are available in the repository's local build output. They preserve the database and service configuration under `C:\ProgramData\PisoPulse\Server`.
