@@ -3,7 +3,7 @@
 Public update channel for the PisoNet Windows server.
 
 - Branch: `release/server`
-- Server build: `0.49`
+- Server build: see `production-manifest.json` (current OTA test: `0.57`)
 - Files are listed with SHA-256 checksums in `manifest.json`.
 
 ## OTA behavior
@@ -34,16 +34,19 @@ Build `0.49` publishes the proposal-based live Admin UI wired to the current ser
 
 ## Recent production server releases
 
+- **0.57 (2.0.6):** OTA test build. Use it to validate the signed executable package and service restart path.
+- **0.56 (2.0.5):** Fixes server OTA version ordering by using the server build number and refreshes the compiled updater helper in the full setup installer. OTA does not replace that helper; servers with the old helper must install the full 0.56 setup once before testing OTA.
 - **0.55 (2.0.4):** Uses the server build number as the authoritative OTA ordering check. A stale or already-advanced server version string no longer rejects a higher server build.
 - **0.54 (2.0.3):** OTA test build.
 - **0.53 (2.0.2):** Retries service startup and confirms the Service Control Manager state during update and recovery.
 
 ## Install and OTA test guide
 
-1. Confirm the server is healthy at `http://127.0.0.1:3210/api/health` and note its `build` value.
-2. Open Admin → Server OTA and select **Check again**. Confirm the latest build and release files are shown.
-3. Select **Install update** once and allow the server service to restart. Do not stop the service manually during the update.
-4. Wait for the admin page to reconnect, then confirm `/api/health` reports the target build and a healthy service.
-5. If the service remains stopped, run `Start-Service PisoPulseServer` in elevated PowerShell and inspect `C:\ProgramData\PisoPulse\Server\logs\server-update-worker.log` before retrying.
+1. For a server that reports build `0.55` or earlier, install the full `PisoPulse Server Setup 0.56` installer once. It refreshes `PisoPulseUpdater.exe` while preserving the database and service configuration under `C:\ProgramData\PisoPulse\Server`.
+2. Open `http://127.0.0.1:3210/api/health` and confirm the service is healthy and reports build `0.56`.
+3. Open Admin → Server OTA and select **Check again**. Confirm build `0.57` and its signed release files are shown.
+4. Select **Install update** once and allow the server service to restart. Do not stop the service manually during the update.
+5. Wait for the admin page to reconnect, then confirm `/api/health` reports build `0.57` and a healthy service.
+6. If the service remains stopped, run `Start-Service PisoPulseServer` in elevated PowerShell and inspect `C:\ProgramData\PisoPulse\Server\logs\server-update-worker.log` before retrying.
 
 Full setup installers are available in the repository's local build output. They preserve the database and service configuration under `C:\ProgramData\PisoPulse\Server`.
