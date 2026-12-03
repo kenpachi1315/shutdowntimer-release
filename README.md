@@ -4,11 +4,11 @@ Public update channel for the PisoNet Windows server.
 
 - Branch: `release/server`
 - Server build: see `production-manifest.json` (current OTA test: `0.57`)
-- Files are listed with SHA-256 checksums in `manifest.json`.
+- The production OTA payload and SHA-256 checksums are listed in `production-manifest.json`.
 
 ## OTA behavior
 
-Admin → Server OTA checks this branch. An administrator explicitly starts installation. The server downloads only the manifest allowlist over HTTPS, verifies SHA-256 checksums, stages backups, stops the `PisoNetServer` service, replaces the server Python modules and admin UI, then restarts the service. It checks `/api/health`; if the new build does not become healthy, it restores the previous files. SQLite data, service configuration, logs, client installs, and Telegram settings are outside the release payload.
+Admin → Server OTA checks this branch. An administrator explicitly starts installation. The updater downloads the allowlisted executable package over HTTPS, verifies the Ed25519 signature and SHA-256 checksums, backs up the current server files, stops the `PisoPulseServer` service, installs the new executable payload, and starts the service again. It checks `/api/health`; if the new build does not become healthy, it restores the previous files. SQLite data, service configuration, logs, client installs, and Telegram settings are outside the release payload. OTA intentionally does not replace the updater helper that launched the update, so install the full setup installer once to refresh an older helper.
 
 Build `0.29` adds the dedicated Server OTA page, Windows `C:\TEMP\PisoNetServerOTA` staging, Unix `/tmp/PisoNetServerOTA` staging, and manual recovery/rollback controls. It also removes the Policy application status panel. Servers earlier than build `0.18` do not have the OTA updater. Manually update those servers to build `0.19` once using these five files; later higher builds can be installed from the admin page. Servers already on `0.18` can install `0.19` directly from the admin page.
 
