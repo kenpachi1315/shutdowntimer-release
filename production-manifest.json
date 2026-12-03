@@ -1,0 +1,277 @@
+{
+  "schema_version": 1,
+  "product_id": "piso-pulse-server",
+  "version": "2.0.10",
+  "build": "0.61",
+  "archive": "PisoPulseServer_0.61.zip",
+  "archive_size": 88011507,
+  "archive_sha256": "67df1c23ae103acfe8166544a5ca399036161a458b8d2dc28f177a4f116ea985",
+  "files": [
+    {
+      "path": "PisoPulseServer.exe",
+      "size": 32346112,
+      "sha256": "652f35c6e48085fab9e7ead20162c16221db72df7ebaafb5aaefdd1c4e999e3a"
+    },
+    {
+      "path": "PisoPulseService.exe",
+      "size": 18845338,
+      "sha256": "77bc980a0ad882ada588d7682ad4281fcdf4a540e6dd599e35d3a28d1f622448"
+    },
+    {
+      "path": "PisoPulseService.xml",
+      "size": 824,
+      "sha256": "e97817812e15b2012bbfa75da783e79930c3bbafbecedae329d73a95a77188a8"
+    },
+    {
+      "path": "_bz2.pyd",
+      "size": 86896,
+      "sha256": "65f610646d10d5babea080e060d244b546ec52c54012e5e937dc72dcc2e2e7bc"
+    },
+    {
+      "path": "_cffi_backend.pyd",
+      "size": 181248,
+      "sha256": "9af5e4f68a41f26b726f2e9424f9d58a4f5666189f6a48be95f406b257102aec"
+    },
+    {
+      "path": "_ctypes.pyd",
+      "size": 127480,
+      "sha256": "0e56107a891100535f2da79d85a5ae65ff1227b4765bd108f8593ac1a1110d81"
+    },
+    {
+      "path": "_decimal.pyd",
+      "size": 262000,
+      "sha256": "aeacfead2befcc0768063a037bb64bd32109ae09cb144e5f571b04dd7965db9d"
+    },
+    {
+      "path": "_hashlib.pyd",
+      "size": 68976,
+      "sha256": "03d233dbace599168eaffec823de6ed7beec8c2a4ebfe9b8a3d8e042a59af3ba"
+    },
+    {
+      "path": "_lzma.pyd",
+      "size": 161136,
+      "sha256": "e3deecc1f59a3b811c608861decd84de1e8df8bafd5e2b39188861318c5a38cf"
+    },
+    {
+      "path": "_queue.pyd",
+      "size": 33784,
+      "sha256": "48e76e0ad63f6932b4a77b5819f41c1e7595636ca8d9e824f0943a14b8bb5035"
+    },
+    {
+      "path": "_socket.pyd",
+      "size": 85496,
+      "sha256": "3efa4636cf9e350856f6927d67a4c2564bf9bd2758a00bbf17d3aece5b60016d"
+    },
+    {
+      "path": "_sqlite3.pyd",
+      "size": 126184,
+      "sha256": "64b51df2805c58b023a875e8ae3be7ac7f61ef664f32ca6c90f6315da47ef0bc"
+    },
+    {
+      "path": "_ssl.pyd",
+      "size": 179432,
+      "sha256": "0bc527d2dbc50009f43b2ed5d5982c4f63f4b647647ffa9eda612dcda80f6040"
+    },
+    {
+      "path": "_uuid.pyd",
+      "size": 27128,
+      "sha256": "acce4f281d7ffb2dec0997527faf25b1df62ad7bd3032c568ddcf65c90edc867"
+    },
+    {
+      "path": "_wmi.pyd",
+      "size": 40304,
+      "sha256": "a980f1e7a29842bd946863fc2693fbeb555a9dc0f9e1630dfed9a2fcdef3ece2"
+    },
+    {
+      "path": "_zoneinfo.pyd",
+      "size": 49656,
+      "sha256": "76f1439cda82ab6976df6ba505c4079444703f6d44d8b0259ce59c0ff4279fb4"
+    },
+    {
+      "path": "cryptography/hazmat/bindings/_rust.pyd",
+      "size": 8978944,
+      "sha256": "1c7882b8faf818b6f0008b14278421dccbada57d38e89f1fe22de8d482d4542c"
+    },
+    {
+      "path": "cv2/cv2.pyd",
+      "size": 90035200,
+      "sha256": "cac7ab5a527250083269441b45d39e90a0dcafabb5d5b524b8c706f3c0b4ae55"
+    },
+    {
+      "path": "cv2/opencv_videoio_ffmpeg510_64.dll",
+      "size": 41171968,
+      "sha256": "939bb62c07dd6884fef14d31bd423aee1be8f6a08cac599593b73540b8e3c326"
+    },
+    {
+      "path": "cv2_enumerate_cameras.libs/msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+      "size": 575056,
+      "sha256": "a4c2229bdc2a2a630acdc095b4d86008e5c3e3bc7773174354f3da4f5beb9cde"
+    },
+    {
+      "path": "cv2_enumerate_cameras/_windows_backend.pyd",
+      "size": 19968,
+      "sha256": "2d05a50ee38a3523813882212ecb367544e329137271b29e7e63f6dabc0e8b9a"
+    },
+    {
+      "path": "imageio_ffmpeg/binaries/README.md",
+      "size": 109,
+      "sha256": "9f031ed731ac59e8b95abb8264a140794b948f851df408abeae35539b15d96dd"
+    },
+    {
+      "path": "imageio_ffmpeg/binaries/ffmpeg-win-x86_64-v9.0.2.exe",
+      "size": 105423872,
+      "sha256": "3256173f3f8bffd7df12227c68adf68025edb1832273a9530688a7bb1ed8edec"
+    },
+    {
+      "path": "libcrypto-3.dll",
+      "size": 5231472,
+      "sha256": "ccfffddcd3defb8d899026298af9af43bc186130f8483d77e97c93233d5f27d7"
+    },
+    {
+      "path": "libffi-8.dll",
+      "size": 39696,
+      "sha256": "eff52743773eb550fcc6ce3efc37c85724502233b6b002a35496d828bd7b280a"
+    },
+    {
+      "path": "libssl-3.dll",
+      "size": 794992,
+      "sha256": "007142039f04d04e0ed607bda53de095e5bc6a8a10d26ecedde94ea7d2d7eefe"
+    },
+    {
+      "path": "licenses/WinSW-LICENSE.txt",
+      "size": 1179,
+      "sha256": "4cd7fb75f5aca843de287d2470f1f13180acedce924a368fc0f09af44c930a72"
+    },
+    {
+      "path": "numpy.libs/libscipy_openblas64_-4e39871015dc1470c682dc512497ee22.dll",
+      "size": 20589568,
+      "sha256": "4e39871015dc1470c682dc512497ee22cc0dd189fc35aac1d6767605843f2a7a"
+    },
+    {
+      "path": "numpy.libs/msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+      "size": 575056,
+      "sha256": "a4c2229bdc2a2a630acdc095b4d86008e5c3e3bc7773174354f3da4f5beb9cde"
+    },
+    {
+      "path": "numpy/_core/_multiarray_tests.pyd",
+      "size": 66048,
+      "sha256": "0493a4809f9c427ad266d3b9a2bc1208247757395329fc38baafeff6a2dc3352"
+    },
+    {
+      "path": "numpy/_core/_multiarray_umath.pyd",
+      "size": 3855872,
+      "sha256": "50fee2706de28b9bc1d10f8bdbd198668f5a0ddfa8830a4074e7638db8fcccd2"
+    },
+    {
+      "path": "numpy/fft/_pocketfft_umath.pyd",
+      "size": 276480,
+      "sha256": "940cdb765d44d03e2c6d590381cf74a9eb48fa30afb4474e09ea436d36268fae"
+    },
+    {
+      "path": "numpy/linalg/_umath_linalg.pyd",
+      "size": 112640,
+      "sha256": "cae021d0778d9dfc900002916ed1284b252552b4139788098522a0abf4a15b82"
+    },
+    {
+      "path": "numpy/random/_bounded_integers.pyd",
+      "size": 208896,
+      "sha256": "9dc80bbfba29388cac97134a15dac0511cc75b7c30a53ba802bd780cde3d20d6"
+    },
+    {
+      "path": "numpy/random/_common.pyd",
+      "size": 177152,
+      "sha256": "8872db9eb8eb82368465293020d1467d1a345a4d963ecdb72262f1c3a4dea10a"
+    },
+    {
+      "path": "numpy/random/_generator.pyd",
+      "size": 624640,
+      "sha256": "8513c2d0b08481365e4980f3dcb9cd8bbe8e8a153026d5f50eaae46476e9f35c"
+    },
+    {
+      "path": "numpy/random/_mt19937.pyd",
+      "size": 93184,
+      "sha256": "fa73341778575309bd9634f96872ee4e266cd134ae7e241b42c82184f68739cb"
+    },
+    {
+      "path": "numpy/random/_pcg64.pyd",
+      "size": 105984,
+      "sha256": "03c2c316438742c28d01897a186a8ecfeb939de40836c6392b58a2b16440eb08"
+    },
+    {
+      "path": "numpy/random/_philox.pyd",
+      "size": 92672,
+      "sha256": "2c39a1ff19d02c696ac487f1d69d3aa690edaf071405d034a11d96ad2e63fe30"
+    },
+    {
+      "path": "numpy/random/_sfc64.pyd",
+      "size": 64000,
+      "sha256": "b7ebb2f54e0b6f5aac932a047a8250d29d591bc313169c3a97afdfa726bec7d6"
+    },
+    {
+      "path": "numpy/random/bit_generator.pyd",
+      "size": 173568,
+      "sha256": "79cad5a9390b7d946e70f67670abf302a1e9f2183f783fa92c8c90b8ec8b43cf"
+    },
+    {
+      "path": "numpy/random/mtrand.pyd",
+      "size": 522752,
+      "sha256": "c19336d2cd2c57fc3a046f3e3dcbf3f30b5fbed9db5d725019f16dac15397b6a"
+    },
+    {
+      "path": "production-build.json",
+      "size": 256,
+      "sha256": "fed28cdf6cecc3e70dc6d2495e5e45e6645c9f2d64d444e1dfe59c975840116f"
+    },
+    {
+      "path": "python3.dll",
+      "size": 70376,
+      "sha256": "fb975a606e7fbf74f64260e3f60c3490b4f74a183c0926fd6ed1ac4c52ac7b1c"
+    },
+    {
+      "path": "python312.dll",
+      "size": 6945272,
+      "sha256": "9a0e3435aaa680d868150f87ab3e388ad2eebc22f87e036155c7b4eda8cd2120"
+    },
+    {
+      "path": "resources/piso-pulse-icon.svg",
+      "size": 1544,
+      "sha256": "ad2854bda743b3f0df0275700df9c7102f7907316559e0f7ac76727193f4a55b"
+    },
+    {
+      "path": "resources/update-public-key.pem",
+      "size": 113,
+      "sha256": "6db7f439daef55a1a5bb6fd62cb4739ded93ba991bebf67714f435f53f3e6507"
+    },
+    {
+      "path": "select.pyd",
+      "size": 33136,
+      "sha256": "d4d7181b11db0bd22a6cd5cda6f8583d1f5c77615fd0a6ca33350619d6e0438a"
+    },
+    {
+      "path": "sqlite3.dll",
+      "size": 1583608,
+      "sha256": "8daa45684bf6688fca28d956b2e8942f2fa98f656675ce68e6d61dd869848a7a"
+    },
+    {
+      "path": "unicodedata.pyd",
+      "size": 1140592,
+      "sha256": "208ee1cd3cbad0828433ca7246b05be2b1ff5569983d27d296c0b38888585488"
+    },
+    {
+      "path": "vcruntime140.dll",
+      "size": 120400,
+      "sha256": "052ad6a20d375957e82aa6a3c441ea548d89be0981516ca7eb306e063d5027f4"
+    },
+    {
+      "path": "vcruntime140_1.dll",
+      "size": 49776,
+      "sha256": "6a99bc0128e0c7d6cbbf615fcc26909565e17d4ca3451b97f8987f9c6acbc6c8"
+    },
+    {
+      "path": "web/admin_v2.html",
+      "size": 291050,
+      "sha256": "8d490ee97a415050e2e5154a67e4e12e7916c52ad8420a8ac5e26c43d88af7c9"
+    }
+  ],
+  "signature": "kmbgmL5DW1sHWYe1wPJr9Uim86qD3VXGot8+UPZYjkcFV5U1Rg5mw7r4R7Yq/PQHYsjzyjnM/Toiq1hXoPs4BA=="
+}
