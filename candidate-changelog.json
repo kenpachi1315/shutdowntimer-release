@@ -1,0 +1,6 @@
+{
+  "channel": "candidate",
+  "release_tag": "pisopulse-client-0.4.106-server-2.0.16-build-0.74-candidate",
+  "published_at": "2026-12-09T21:27:38Z",
+  "notes": "PisoPulse candidate release for OTA testing. See the signed package manifest for versions and compatibility."
+}
