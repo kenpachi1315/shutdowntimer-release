@@ -1,54 +1,54 @@
 {
   "schema_version": 1,
   "product_id": "pisopulse-release",
-  "release_tag": "pisopulse-client-0.4.108-server-2.0.16-build-0.77",
+  "release_tag": "pisopulse-client-0.4.109-server-2.0.17-build-0.78",
   "channel": "stable",
-  "source_commit": "7e0747022b489cac76e1c0c31dc51de1a859eed2",
-  "published_at": "2026-12-10T03:05:47Z",
-  "release_notes": "PisoPulse Client 0.4.108 and Server 2.0.16 build 0.77\n\n- Client OTA uses the Stable release feed. Older dashboard requests with a Candidate selection resolve to Stable, and previously signed cached builds remain available for authorized rollback.\n- Server OTA reports when the feed build is older than the installed build and keeps installation disabled. Signed Server OTA metadata binds the archive URL to its GitHub release tag.\n- Session Timer media now reports per-entry playback status and skips failed clips. Maintenance Mode provides a copyable playback diagnostic for enabled media. Direct HTTPS files and verified server-hosted videos are available for muted fallback.\n- Update the server to build 0.77 before downloading this Client OTA package.",
+  "source_commit": "aea90fc24e404e9247c651548d83f1e40c348779",
+  "published_at": "2026-12-10T05:16:38Z",
+  "release_notes": "PisoPulse 0.4.109 adds registered member time wallets and sign-in session transfers. A verified source lock is required before destination access. Server 2.0.17 build 0.78 adds audited time adjustments and member session policies.",
   "server": {
-    "version": "2.0.16",
-    "build": "0.77"
+    "version": "2.0.17",
+    "build": "0.78"
   },
   "packages": [
     {
       "package_type": "client-ota",
       "product_id": "piso-pulse-client",
-      "version": "0.4.108",
-      "build": "0.4.108",
+      "version": "0.4.109",
+      "build": "0.4.109",
       "platform": "windows",
       "architecture": "x64",
-      "filename": "Pisonet.Client.0.4.108.exe",
-      "download_url": "https://raw.githubusercontent.com/kenpachi1315/shutdowntimer-release/release/client/Pisonet.Client.0.4.108.exe",
-      "size": 11904512,
-      "sha256": "46c1599a163e70c7597194d94b05071903a394cae975cde57efa2bfab89a8842",
-      "minimum_server_version": "2.0.16",
-      "minimum_server_build": "0.77"
+      "filename": "Pisonet.Client.0.4.109.exe",
+      "download_url": "https://raw.githubusercontent.com/kenpachi1315/shutdowntimer-release/release/client/Pisonet.Client.0.4.109.exe",
+      "size": 11907584,
+      "sha256": "be77c1d42549adff24fec325ce300ea60835281c5022398b8d1dccb34391b62a",
+      "minimum_server_version": "2.0.17",
+      "minimum_server_build": "0.78"
     },
     {
       "package_type": "client-full",
       "product_id": "piso-pulse-client",
-      "version": "0.4.108",
-      "build": "0.4.108",
+      "version": "0.4.109",
+      "build": "0.4.109",
       "platform": "windows",
       "architecture": "x64",
-      "filename": "Pisonet.Full.Client.0.4.108.exe",
-      "download_url": "https://github.com/kenpachi1315/shutdowntimer-release/releases/download/pisopulse-client-0.4.108-server-2.0.16-build-0.77/Pisonet.Full.Client.0.4.108.exe",
-      "size": 12517955,
-      "sha256": "72b334027d8877787f2fd985682efe4806a4f1e9b07c28ea9711600aa6c363a6"
+      "filename": "Pisonet.Full.Client.0.4.109.exe",
+      "download_url": "https://github.com/kenpachi1315/shutdowntimer-release/releases/download/pisopulse-client-0.4.109-server-2.0.17-build-0.78/Pisonet.Full.Client.0.4.109.exe",
+      "size": 12521536,
+      "sha256": "8b2b597b23438239653a1fb06c6a3e33e81995f0efd024e54717ef822e8f1184"
     },
     {
       "package_type": "server-full",
       "product_id": "piso-pulse-server",
-      "version": "2.0.16",
-      "build": "0.77",
+      "version": "2.0.17",
+      "build": "0.78",
       "platform": "windows",
       "architecture": "x64",
-      "filename": "PisoPulse_Server_Setup_2.0.16_build_0.77.exe",
-      "download_url": "https://github.com/kenpachi1315/shutdowntimer-release/releases/download/pisopulse-client-0.4.108-server-2.0.16-build-0.77/PisoPulse_Server_Setup_2.0.16_build_0.77.exe",
-      "size": 93718511,
-      "sha256": "a0a938b892424be598eb40a54e14c1c038f6bb09d8cbe59ffae750b9cf4ee73a"
+      "filename": "PisoPulse_Server_Setup_2.0.17_build_0.78.exe",
+      "download_url": "https://github.com/kenpachi1315/shutdowntimer-release/releases/download/pisopulse-client-0.4.109-server-2.0.17-build-0.78/PisoPulse_Server_Setup_2.0.17_build_0.78.exe",
+      "size": 93822421,
+      "sha256": "261b510216494eb78f83e5b8b44532b32f3fd65c7bd5a626d5f05a8a8f3e9c35"
     }
   ],
-  "signature": "w/woXGVGHC2D6tvDPD3qprmFz6cGjwR2ywhh2+5KazG9GlZzKDt9MHIMyEh9PZI7TT5LiPPdCbdzNjj5i+qUBQ=="
+  "signature": "lOsa3bBx7720oRvDUQvqxAO3f27PT/tx9aDkgGz8pCP2Cn8Wmlyjy7W4jq7daV7AB+FFLciOXhoO2bpo6BwRAQ=="
 }

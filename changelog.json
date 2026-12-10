@@ -1,6 +1,6 @@
 {
   "channel": "stable",
-  "release_tag": "pisopulse-client-0.4.108-server-2.0.16-build-0.77",
-  "published_at": "2026-12-10T03:05:47Z",
-  "notes": "PisoPulse Client 0.4.108 and Server 2.0.16 build 0.77\n\n- Client OTA uses the Stable release feed. Older dashboard requests with a Candidate selection resolve to Stable, and previously signed cached builds remain available for authorized rollback.\n- Server OTA reports when the feed build is older than the installed build and keeps installation disabled. Signed Server OTA metadata binds the archive URL to its GitHub release tag.\n- Session Timer media now reports per-entry playback status and skips failed clips. Maintenance Mode provides a copyable playback diagnostic for enabled media. Direct HTTPS files and verified server-hosted videos are available for muted fallback.\n- Update the server to build 0.77 before downloading this Client OTA package."
+  "release_tag": "pisopulse-client-0.4.109-server-2.0.17-build-0.78",
+  "published_at": "2026-12-10T05:16:38Z",
+  "notes": "PisoPulse 0.4.109 adds registered member time wallets and sign-in session transfers. A verified source lock is required before destination access. Server 2.0.17 build 0.78 adds audited time adjustments and member session policies."
 }
