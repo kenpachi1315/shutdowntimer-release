@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "product_id": "piso-pulse-server",
-  "version": "2.0.16",
-  "build": "0.77",
-  "archive": "PisoPulseServer_0.77.zip",
-  "archive_size": 88454544,
-  "archive_sha256": "8e56aef78eaa0a9a79b7b40eb35299280a7b295f527f806033035f717eeca66a",
+  "version": "2.0.17",
+  "build": "0.78",
+  "archive": "PisoPulseServer_0.78.zip",
+  "archive_size": 88556348,
+  "archive_sha256": "157531a5b0053d8f2b88309c795a67f1b861cbf36fe4285e183a58ffebbc54dd",
   "files": [
     {
       "path": "PisoPulseServer.exe",
-      "size": 29489152,
-      "sha256": "bffaebc8ee0f7f3e0c68a83b4c93c7504204df0ff45b712e0e4db809dc0482a5"
+      "size": 29988864,
+      "sha256": "98219366bd5f819db576b720e47471995d6976926e95e4c4f546b503bbc5ae3e"
     },
     {
       "path": "PisoPulseService.exe",
@@ -225,7 +225,7 @@
     {
       "path": "production-build.json",
       "size": 256,
-      "sha256": "eb6226db8712d376dd97b2ac02c31f7155b156b9678f7bf8a43a81aa38c08e44"
+      "sha256": "8601659b804882fe16c08cc261c97b2d262f48543c47613c5fab3048bd550b76"
     },
     {
       "path": "pyexpat.pyd",
@@ -3314,8 +3314,8 @@
     },
     {
       "path": "web/admin_v2.html",
-      "size": 507326,
-      "sha256": "c468004671f84774239d13cbe124bc821a7bc76a5a3cc5aef1702b00e82b7eb3"
+      "size": 516287,
+      "sha256": "bcefeec9176323238f0d63a53039f58c5df235ab9dbf79bcd746dd2a481041c7"
     },
     {
       "path": "web/financial_ledger.js",
@@ -3343,7 +3343,7 @@
       "sha256": "02b4eadbd5d48c6b6590b057d6b0cf9a2f8d24ddbfb8ae9c1c4e37a112987897"
     }
   ],
-  "archive_url": "https://github.com/kenpachi1315/shutdowntimer-release/releases/download/pisopulse-client-0.4.108-server-2.0.16-build-0.77/PisoPulseServer_0.77.zip",
-  "release_tag": "pisopulse-client-0.4.108-server-2.0.16-build-0.77",
-  "signature": "+yN3Xp1LSxLZBTgBo61d9un7sCNjHxVqfpJUBCeeBzyPTGGuv59fpqw1PQ4f19O21p61YDozzR7sFfo5Oq6BBA=="
+  "archive_url": "https://github.com/kenpachi1315/shutdowntimer-release/releases/download/pisopulse-client-0.4.109-server-2.0.17-build-0.78/PisoPulseServer_0.78.zip",
+  "release_tag": "pisopulse-client-0.4.109-server-2.0.17-build-0.78",
+  "signature": "9V6XpgtTriK5lvMjMN2wzcqxlYesL4oU9e4EfVwjP4N6HXLcQFkbzW3fs+rPCAfArol/Nm7f2cFzEKqtr97xBg=="
 }
