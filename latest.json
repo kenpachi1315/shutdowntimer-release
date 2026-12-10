@@ -2,9 +2,9 @@
   "schema_version": 1,
   "product_id": "piso-pulse-release-channel",
   "channel": "stable",
-  "release_tag": "pisopulse-client-0.4.109-server-2.0.17-build-0.78",
-  "manifest_url": "https://raw.githubusercontent.com/kenpachi1315/shutdowntimer-release/release/client/manifests/pisopulse-client-0.4.109-server-2.0.17-build-0.78.json",
-  "manifest_sha256": "003f46480eddc80365c2a519f3b767c1db024862facba6680e23b7e9db26bd2d",
-  "published_at": "2026-12-10T05:16:38Z",
-  "signature": "TiBt5tdqpGgK+W1QWsgWU++B/SylvYIESwDVA2jCYCfPzyjBgj9hu0GtfILJFb6qoMuumYdiJbGPxTkLfi7IBQ=="
+  "release_tag": "pisopulse-client-0.4.110-server-2.0.18-build-0.79",
+  "manifest_url": "https://raw.githubusercontent.com/kenpachi1315/shutdowntimer-release/release/client/manifests/pisopulse-client-0.4.110-server-2.0.18-build-0.79.json",
+  "manifest_sha256": "c145202ce59ed99ae44bb4e47fec9175099c258999a5d1990a00d1141cd988cc",
+  "published_at": "2026-12-10T07:28:03Z",
+  "signature": "G9hpnyTUr1CcJN+ffV/GWs6T4YbvHHi9EoCB2upbR2G/pbmfNzMqiVJGyuj/IjoAFpnguAgIaC+SmlM50gh7Cw=="
 }
