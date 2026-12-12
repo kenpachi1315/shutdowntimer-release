@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "product_id": "piso-pulse-server",
-  "version": "2.0.18",
-  "build": "0.79",
-  "archive": "PisoPulseServer_0.79.zip",
-  "archive_size": 88577526,
-  "archive_sha256": "d40933e704b2dc0d1ec8eee0b5aaa952276854ad0abd48975263e1a1ef0caea8",
+  "version": "2.0.22",
+  "build": "0.83",
+  "archive": "PisoPulseServer_0.83.zip",
+  "archive_size": 89610452,
+  "archive_sha256": "109e871bd1bd980cfb32c79caac0ec80b27a696ca4f2614228293aa3ea0c2dd7",
   "files": [
     {
       "path": "PisoPulseServer.exe",
-      "size": 30066176,
-      "sha256": "c6ff4600a73599ce01486570918513a41c75348e5abee04492281cecee378807"
+      "size": 38129664,
+      "sha256": "cd9b1fd56610ce6c89037979a3e914740ae628f558d3e070b36e920d7e3a445d"
     },
     {
       "path": "PisoPulseService.exe",
@@ -224,8 +224,8 @@
     },
     {
       "path": "production-build.json",
-      "size": 256,
-      "sha256": "39df3c56bc65422920981b7d917eff6d34b5752248bceff391a3ef1d8b383b19"
+      "size": 277,
+      "sha256": "2ce97d38ca58ad00d0a016584c8d93e77db5b25b4ae394b156cfbc17f413bcd3"
     },
     {
       "path": "pyexpat.pyd",
@@ -3303,19 +3303,39 @@
       "sha256": "6a99bc0128e0c7d6cbbf615fcc26909565e17d4ca3451b97f8987f9c6acbc6c8"
     },
     {
+      "path": "web/admin_messaging.js",
+      "size": 27941,
+      "sha256": "5cf0e470c461006552d1c6911ec6c8caffe34491cbbf22bb1425dd2993cf40ee"
+    },
+    {
       "path": "web/admin_shell.css",
-      "size": 25830,
-      "sha256": "574b552067ca6a62a49cb615ce7410ba8b792a9959a69932612d8d9622a1184a"
+      "size": 29930,
+      "sha256": "9b6f19f4f0bf0090eaacaff8e94592a163fc28b06f61ebd6dab83a2b9ceaf5cb"
     },
     {
       "path": "web/admin_shell.js",
-      "size": 20007,
-      "sha256": "1d68a1d0f6a5f6a4d608816192b6c8378c737bd91e23b2a5bcfc39d187e3f662"
+      "size": 16105,
+      "sha256": "95c215fac36d5e0a9b4b8b2b404c84ca86b3a5acdfd1e6fb9d6f8ff4f2df79b7"
     },
     {
       "path": "web/admin_v2.html",
-      "size": 518242,
-      "sha256": "33e59e31ce67235829b97eba8cf94f9a5e3cfbb516a94e23ee517da75e37fad2"
+      "size": 583584,
+      "sha256": "ef5d82b5c9909bacc2c8e7f2f9dc658d814b403247fec7c48c123b6944ebc79e"
+    },
+    {
+      "path": "web/customer_chat.css",
+      "size": 2206,
+      "sha256": "d7d1ee60f741960476d52dfb8a24f2377246e4efa38efb8f1b99ef8b5b6de947"
+    },
+    {
+      "path": "web/customer_chat.html",
+      "size": 1479,
+      "sha256": "56b99b106b90e0ead3f353dd60157baef74a2145ab0d8ffd2f57393c893f9ed7"
+    },
+    {
+      "path": "web/customer_chat.js",
+      "size": 6813,
+      "sha256": "72f6a90354fe5817080997f46640c6ea4abe91ca0127afa8ddd223651b1a3bd8"
     },
     {
       "path": "web/financial_ledger.js",
@@ -3324,8 +3344,8 @@
     },
     {
       "path": "web/layout_studio.js",
-      "size": 13492,
-      "sha256": "e8576567cd637594e7c8e30bfb53b8c38170d8d1fe91ea4d5f61cd926daebf7d"
+      "size": 13522,
+      "sha256": "e9d63e829523494a3a9fb6a42063f710be8a41fbec9d46f0a34bffd87c45add8"
     },
     {
       "path": "web/pisopulse_studio.html",
@@ -3339,11 +3359,31 @@
     },
     {
       "path": "web/session_timer.js",
-      "size": 20111,
-      "sha256": "02b4eadbd5d48c6b6590b057d6b0cf9a2f8d24ddbfb8ae9c1c4e37a112987897"
+      "size": 24747,
+      "sha256": "2aefff0e8291595bb960478d7db46a00e2e90f91a6e1e44f7eee2a38e63bf17e"
+    },
+    {
+      "path": "web/shop_messaging.css",
+      "size": 4857,
+      "sha256": "0539fcf8b49f1159ff7bef979d17e834a8cc853ba5f7ef5cce5dcad261f9450d"
+    },
+    {
+      "path": "web/store.html",
+      "size": 2023,
+      "sha256": "52464811c5e4fab9b13c950d2b1c0c2b37a8e433c26450ac256d92af1a741274"
+    },
+    {
+      "path": "web/store_browser.css",
+      "size": 2617,
+      "sha256": "60cbf71c3cf21516dd828f6422696dc1aa3721abf2e3ec58527abc4e0de8f007"
+    },
+    {
+      "path": "web/store_browser.js",
+      "size": 8818,
+      "sha256": "bed8c2a97f68d10ee8372dc8fc226667c66265d67a59b0c8ae62dfcde61b3e69"
     }
   ],
-  "archive_url": "https://github.com/kenpachi1315/shutdowntimer-release/releases/download/pisopulse-client-0.4.110-server-2.0.18-build-0.79/PisoPulseServer_0.79.zip",
-  "release_tag": "pisopulse-client-0.4.110-server-2.0.18-build-0.79",
-  "signature": "5EnxRLW1tp4TLTaabQa0n1WwoV9IFgj4GLUUc575TWe0oM0jq8pU7XHKCjxKwKWoTyMv1Sec8q08rptd9zhuBw=="
+  "archive_url": "https://github.com/kenpachi1315/shutdowntimer-release/releases/download/pisopulse-client-0.4.113-server-2.0.22-build-0.83/PisoPulseServer_0.83.zip",
+  "release_tag": "pisopulse-client-0.4.113-server-2.0.22-build-0.83",
+  "signature": "T0C55OPl4F7ITjGenMnoo3SdJMDL6vazRlAGEZcHD9qTJvOAlo3Ei/+i0+d1H8bzelGnZfLhzoDNfie6/ZJnAw=="
 }
