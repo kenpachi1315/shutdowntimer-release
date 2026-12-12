@@ -1,54 +1,54 @@
 {
   "schema_version": 1,
   "product_id": "pisopulse-release",
-  "release_tag": "pisopulse-client-0.4.113-server-2.0.22-build-0.83",
+  "release_tag": "pisopulse-client-0.4.114-server-2.0.22-build-0.84",
   "channel": "stable",
-  "source_commit": "12a4b8c289b9da0f3dc3095c8c5c9e6db5213957",
-  "published_at": "2026-12-12T07:50:28Z",
-  "release_notes": "PisoPulse Stable release from source commit 12a4b8c289b9da0f3dc3095c8c5c9e6db5213957.",
+  "source_commit": "84b76c3306a8382fb9550094aa1f07c22204d92d",
+  "published_at": "2026-12-12T12:17:51Z",
+  "release_notes": "PisoPulse Stable release from source commit 84b76c3306a8382fb9550094aa1f07c22204d92d.",
   "server": {
     "version": "2.0.22",
-    "build": "0.83"
+    "build": "0.84"
   },
   "packages": [
     {
       "package_type": "client-ota",
       "product_id": "piso-pulse-client",
-      "version": "0.4.113",
-      "build": "0.4.113",
+      "version": "0.4.114",
+      "build": "0.4.114",
       "platform": "windows",
       "architecture": "x64",
-      "filename": "Pisonet.Client.0.4.113.exe",
-      "download_url": "https://raw.githubusercontent.com/kenpachi1315/shutdowntimer-release/release/client/Pisonet.Client.0.4.113.exe",
-      "size": 12066304,
-      "sha256": "86c910bf8d367731362a112f239a43a7a680d5b3d90c03da021b3e295b3bc65f",
+      "filename": "Pisonet.Client.0.4.114.exe",
+      "download_url": "https://raw.githubusercontent.com/kenpachi1315/shutdowntimer-release/release/client/Pisonet.Client.0.4.114.exe",
+      "size": 11997184,
+      "sha256": "50a8d7b8bed723aed9ab531e24f9ffc26bbf2e113427be281a7ddf1092607787",
       "minimum_server_version": "2.0.22",
-      "minimum_server_build": "0.83"
+      "minimum_server_build": "0.84"
     },
     {
       "package_type": "client-full",
       "product_id": "piso-pulse-client",
-      "version": "0.4.113",
-      "build": "0.4.113",
+      "version": "0.4.114",
+      "build": "0.4.114",
       "platform": "windows",
       "architecture": "x64",
-      "filename": "Pisonet.Full.Client.0.4.113.exe",
-      "download_url": "https://github.com/kenpachi1315/shutdowntimer-release/releases/download/pisopulse-client-0.4.113-server-2.0.22-build-0.83/Pisonet.Full.Client.0.4.113.exe",
-      "size": 12759623,
-      "sha256": "38f082d126f250a7dd9b02389d256b1228af0f4a02e1a58fd8f52acf873cd27d"
+      "filename": "Pisonet.Full.Client.0.4.114.exe",
+      "download_url": "https://github.com/kenpachi1315/shutdowntimer-release/releases/download/pisopulse-client-0.4.114-server-2.0.22-build-0.84/Pisonet.Full.Client.0.4.114.exe",
+      "size": 12760177,
+      "sha256": "d285b224f285fca2211517b2edbe73d53a24259f6533f5d8e9158b67e5179803"
     },
     {
       "package_type": "server-full",
       "product_id": "piso-pulse-server",
       "version": "2.0.22",
-      "build": "0.83",
+      "build": "0.84",
       "platform": "windows",
       "architecture": "x64",
-      "filename": "PisoPulse_Server_Setup_2.0.22_build_0.83.exe",
-      "download_url": "https://github.com/kenpachi1315/shutdowntimer-release/releases/download/pisopulse-client-0.4.113-server-2.0.22-build-0.83/PisoPulse_Server_Setup_2.0.22_build_0.83.exe",
-      "size": 95310512,
-      "sha256": "b118cd8a2037862c3e266afce251d737beab6cf0b5ed411cdde5461ea7bd59cb"
+      "filename": "PisoPulse_Server_Setup_2.0.22_build_0.84.exe",
+      "download_url": "https://github.com/kenpachi1315/shutdowntimer-release/releases/download/pisopulse-client-0.4.114-server-2.0.22-build-0.84/PisoPulse_Server_Setup_2.0.22_build_0.84.exe",
+      "size": 96162467,
+      "sha256": "c39bad0353a585ec0ef0f3b3c64584ebc90d2f0526a9b30d3275390c617012ed"
     }
   ],
-  "signature": "hOl5cGzomy3wKp1DKP2OwyGpngFjMq1XYeyK8QTaC0SMsARAeoznywxFHBCebERIrzHd6yS8/L1KX0shriTyCw=="
+  "signature": "4XyfQl4ZRgDsaCeJDdmeGbI3YoMTJNPvqSEgmEDZnGyNbaAiTA+x8Ig4ORqcw1Rg5elvPfcMY5yw7aXbYjbaBQ=="
 }
