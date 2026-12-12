@@ -1,0 +1,2 @@
+c39bad0353a585ec0ef0f3b3c64584ebc90d2f0526a9b30d3275390c617012ed  PisoPulse_Server_Setup_2.0.22_build_0.84.exe
+d285b224f285fca2211517b2edbe73d53a24259f6533f5d8e9158b67e5179803  Pisonet.Full.Client.0.4.114.exe
