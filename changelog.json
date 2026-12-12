@@ -1,6 +1,6 @@
 {
   "channel": "stable",
-  "release_tag": "pisopulse-client-0.4.110-server-2.0.18-build-0.79",
-  "published_at": "2026-12-10T07:28:03Z",
-  "notes": "# PisoPulse 0.4.110 and Server 2.0.18 build 0.79\n\n- Idle workstations start on Insert Coin after boot, client restart, or OTA. An active paid session resumes according to the existing workstation policy. A confirmed desktop timeout shows a dismissible notice.\n- Stable Client OTA deployments check each workstation's paid and bonus time, coin reservations, member transfers, and maintenance before installation. The workstation stays locked through the update and restarts on Insert Coin.\n- The Client OTA dashboard shows the reported lifecycle, current screen, last heartbeat, available and bonus time, and any OTA blocking reason.\n\nInstall and restart Server 2.0.18 build 0.79 before rolling out Client 0.4.110. After the client restarts, confirm its running version and Insert Coin screen in the Client OTA dashboard."
+  "release_tag": "pisopulse-client-0.4.113-server-2.0.22-build-0.83",
+  "published_at": "2026-12-12T07:50:28Z",
+  "notes": "PisoPulse Stable release from source commit 12a4b8c289b9da0f3dc3095c8c5c9e6db5213957."
 }
