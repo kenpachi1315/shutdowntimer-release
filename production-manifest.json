@@ -2,15 +2,15 @@
   "schema_version": 1,
   "product_id": "piso-pulse-server",
   "version": "2.0.22",
-  "build": "0.83",
-  "archive": "PisoPulseServer_0.83.zip",
-  "archive_size": 89610452,
-  "archive_sha256": "109e871bd1bd980cfb32c79caac0ec80b27a696ca4f2614228293aa3ea0c2dd7",
+  "build": "0.84",
+  "archive": "PisoPulseServer_0.84.zip",
+  "archive_size": 100021345,
+  "archive_sha256": "5e8699561d561bee60fa4a4cd2476fcf3910962f22bf42571d4c5c089b161f52",
   "files": [
     {
       "path": "PisoPulseServer.exe",
-      "size": 38129664,
-      "sha256": "cd9b1fd56610ce6c89037979a3e914740ae628f558d3e070b36e920d7e3a445d"
+      "size": 38592512,
+      "sha256": "095ee8c3946102dadbd45f9c30c7989f3a143776f86747c3eb225b236db2cb31"
     },
     {
       "path": "PisoPulseService.exe",
@@ -116,6 +116,11 @@
       "path": "cv2_enumerate_cameras/_windows_backend.pyd",
       "size": 19968,
       "sha256": "2d05a50ee38a3523813882212ecb367544e329137271b29e7e63f6dabc0e8b9a"
+    },
+    {
+      "path": "docs/ADMIN_ACCOUNT_RECOVERY.md",
+      "size": 2919,
+      "sha256": "0ac60588177c4d409573edb2dafdc5a757c3b678229c433a94c555cd39803676"
     },
     {
       "path": "imageio_ffmpeg/binaries/README.md",
@@ -225,7 +230,7 @@
     {
       "path": "production-build.json",
       "size": 277,
-      "sha256": "2ce97d38ca58ad00d0a016584c8d93e77db5b25b4ae394b156cfbc17f413bcd3"
+      "sha256": "72e26c15d6177b3cdb872d7adcca90248fa1af9fff3cbe404657dec5622c112c"
     },
     {
       "path": "pyexpat.pyd",
@@ -261,6 +266,116 @@
       "path": "sqlite3.dll",
       "size": 1583608,
       "sha256": "8daa45684bf6688fca28d956b2e8942f2fa98f656675ce68e6d61dd869848a7a"
+    },
+    {
+      "path": "tools/admin-recovery/PisoPulseAdminRecovery.exe",
+      "size": 10493952,
+      "sha256": "c8f5218b59045e7bdf77417e8f37cde50491c4c03a388c77d9621465e8a56cf3"
+    },
+    {
+      "path": "tools/admin-recovery/_bz2.pyd",
+      "size": 86896,
+      "sha256": "65f610646d10d5babea080e060d244b546ec52c54012e5e937dc72dcc2e2e7bc"
+    },
+    {
+      "path": "tools/admin-recovery/_cffi_backend.pyd",
+      "size": 181248,
+      "sha256": "9af5e4f68a41f26b726f2e9424f9d58a4f5666189f6a48be95f406b257102aec"
+    },
+    {
+      "path": "tools/admin-recovery/_ctypes.pyd",
+      "size": 127480,
+      "sha256": "0e56107a891100535f2da79d85a5ae65ff1227b4765bd108f8593ac1a1110d81"
+    },
+    {
+      "path": "tools/admin-recovery/_decimal.pyd",
+      "size": 262000,
+      "sha256": "aeacfead2befcc0768063a037bb64bd32109ae09cb144e5f571b04dd7965db9d"
+    },
+    {
+      "path": "tools/admin-recovery/_hashlib.pyd",
+      "size": 68976,
+      "sha256": "03d233dbace599168eaffec823de6ed7beec8c2a4ebfe9b8a3d8e042a59af3ba"
+    },
+    {
+      "path": "tools/admin-recovery/_lzma.pyd",
+      "size": 161136,
+      "sha256": "e3deecc1f59a3b811c608861decd84de1e8df8bafd5e2b39188861318c5a38cf"
+    },
+    {
+      "path": "tools/admin-recovery/_socket.pyd",
+      "size": 85496,
+      "sha256": "3efa4636cf9e350856f6927d67a4c2564bf9bd2758a00bbf17d3aece5b60016d"
+    },
+    {
+      "path": "tools/admin-recovery/_sqlite3.pyd",
+      "size": 126184,
+      "sha256": "64b51df2805c58b023a875e8ae3be7ac7f61ef664f32ca6c90f6315da47ef0bc"
+    },
+    {
+      "path": "tools/admin-recovery/_ssl.pyd",
+      "size": 179432,
+      "sha256": "0bc527d2dbc50009f43b2ed5d5982c4f63f4b647647ffa9eda612dcda80f6040"
+    },
+    {
+      "path": "tools/admin-recovery/_wmi.pyd",
+      "size": 40304,
+      "sha256": "a980f1e7a29842bd946863fc2693fbeb555a9dc0f9e1630dfed9a2fcdef3ece2"
+    },
+    {
+      "path": "tools/admin-recovery/cryptography/hazmat/bindings/_rust.pyd",
+      "size": 8978944,
+      "sha256": "1c7882b8faf818b6f0008b14278421dccbada57d38e89f1fe22de8d482d4542c"
+    },
+    {
+      "path": "tools/admin-recovery/libcrypto-3.dll",
+      "size": 5231472,
+      "sha256": "ccfffddcd3defb8d899026298af9af43bc186130f8483d77e97c93233d5f27d7"
+    },
+    {
+      "path": "tools/admin-recovery/libffi-8.dll",
+      "size": 39696,
+      "sha256": "eff52743773eb550fcc6ce3efc37c85724502233b6b002a35496d828bd7b280a"
+    },
+    {
+      "path": "tools/admin-recovery/libssl-3.dll",
+      "size": 794992,
+      "sha256": "007142039f04d04e0ed607bda53de095e5bc6a8a10d26ecedde94ea7d2d7eefe"
+    },
+    {
+      "path": "tools/admin-recovery/python3.dll",
+      "size": 70376,
+      "sha256": "fb975a606e7fbf74f64260e3f60c3490b4f74a183c0926fd6ed1ac4c52ac7b1c"
+    },
+    {
+      "path": "tools/admin-recovery/python312.dll",
+      "size": 6945272,
+      "sha256": "9a0e3435aaa680d868150f87ab3e388ad2eebc22f87e036155c7b4eda8cd2120"
+    },
+    {
+      "path": "tools/admin-recovery/select.pyd",
+      "size": 33136,
+      "sha256": "d4d7181b11db0bd22a6cd5cda6f8583d1f5c77615fd0a6ca33350619d6e0438a"
+    },
+    {
+      "path": "tools/admin-recovery/sqlite3.dll",
+      "size": 1583608,
+      "sha256": "8daa45684bf6688fca28d956b2e8942f2fa98f656675ce68e6d61dd869848a7a"
+    },
+    {
+      "path": "tools/admin-recovery/unicodedata.pyd",
+      "size": 1140592,
+      "sha256": "208ee1cd3cbad0828433ca7246b05be2b1ff5569983d27d296c0b38888585488"
+    },
+    {
+      "path": "tools/admin-recovery/vcruntime140.dll",
+      "size": 120400,
+      "sha256": "052ad6a20d375957e82aa6a3c441ea548d89be0981516ca7eb306e063d5027f4"
+    },
+    {
+      "path": "tools/admin-recovery/vcruntime140_1.dll",
+      "size": 49776,
+      "sha256": "6a99bc0128e0c7d6cbbf615fcc26909565e17d4ca3451b97f8987f9c6acbc6c8"
     },
     {
       "path": "tzdata/zoneinfo/Africa/Abidjan",
@@ -3304,8 +3419,8 @@
     },
     {
       "path": "web/admin_messaging.js",
-      "size": 27941,
-      "sha256": "5cf0e470c461006552d1c6911ec6c8caffe34491cbbf22bb1425dd2993cf40ee"
+      "size": 28439,
+      "sha256": "6690f0c858137a0950cd73b7c3907e21449ca52ef5d6ae88ad59161277fd8701"
     },
     {
       "path": "web/admin_shell.css",
@@ -3314,13 +3429,13 @@
     },
     {
       "path": "web/admin_shell.js",
-      "size": 16105,
-      "sha256": "95c215fac36d5e0a9b4b8b2b404c84ca86b3a5acdfd1e6fb9d6f8ff4f2df79b7"
+      "size": 16192,
+      "sha256": "0dc7b80eb628e2721c8b2aa893beabda9c74fc6a112e2c16f51c6b7d3191260e"
     },
     {
       "path": "web/admin_v2.html",
-      "size": 583584,
-      "sha256": "ef5d82b5c9909bacc2c8e7f2f9dc658d814b403247fec7c48c123b6944ebc79e"
+      "size": 601259,
+      "sha256": "868683f8bf5e40ea7e61e25b601c85815796938e9b35abda39f6db93f458bb68"
     },
     {
       "path": "web/customer_chat.css",
@@ -3334,8 +3449,8 @@
     },
     {
       "path": "web/customer_chat.js",
-      "size": 6813,
-      "sha256": "72f6a90354fe5817080997f46640c6ea4abe91ca0127afa8ddd223651b1a3bd8"
+      "size": 7028,
+      "sha256": "9a72f938179a97688f6f3f847de2f8ce6976a09289b67b5c2b48215b9be375cc"
     },
     {
       "path": "web/financial_ledger.js",
@@ -3364,26 +3479,26 @@
     },
     {
       "path": "web/shop_messaging.css",
-      "size": 4857,
-      "sha256": "0539fcf8b49f1159ff7bef979d17e834a8cc853ba5f7ef5cce5dcad261f9450d"
+      "size": 4904,
+      "sha256": "0a69cca7e42b97988251707cb65680a6ba3766f098e7b975bbc527d3a633ee70"
     },
     {
       "path": "web/store.html",
-      "size": 2023,
-      "sha256": "52464811c5e4fab9b13c950d2b1c0c2b37a8e433c26450ac256d92af1a741274"
+      "size": 3273,
+      "sha256": "71c6e1c1d24c361bac31b1fe33b98d411a34071c439d2f2f583fcea2d267b2ad"
     },
     {
       "path": "web/store_browser.css",
-      "size": 2617,
-      "sha256": "60cbf71c3cf21516dd828f6422696dc1aa3721abf2e3ec58527abc4e0de8f007"
+      "size": 6628,
+      "sha256": "68800597071870a2b1c6c26d708c424de16362d1659dfd10d735bfcc1923932c"
     },
     {
       "path": "web/store_browser.js",
-      "size": 8818,
-      "sha256": "bed8c2a97f68d10ee8372dc8fc226667c66265d67a59b0c8ae62dfcde61b3e69"
+      "size": 10948,
+      "sha256": "a096d8e05fd8cd48a86519a0aa6f8f0c8195df4b46f908c3d620b0d3a779e79f"
     }
   ],
-  "archive_url": "https://github.com/kenpachi1315/shutdowntimer-release/releases/download/pisopulse-client-0.4.113-server-2.0.22-build-0.83/PisoPulseServer_0.83.zip",
-  "release_tag": "pisopulse-client-0.4.113-server-2.0.22-build-0.83",
-  "signature": "T0C55OPl4F7ITjGenMnoo3SdJMDL6vazRlAGEZcHD9qTJvOAlo3Ei/+i0+d1H8bzelGnZfLhzoDNfie6/ZJnAw=="
+  "archive_url": "https://github.com/kenpachi1315/shutdowntimer-release/releases/download/pisopulse-client-0.4.114-server-2.0.22-build-0.84/PisoPulseServer_0.84.zip",
+  "release_tag": "pisopulse-client-0.4.114-server-2.0.22-build-0.84",
+  "signature": "VvNp8faIu4QoYMEv6OUYd/iO0Js4z3yPqgiLhHidv4W+XQCh+Ua43MVHL2cihw8Cy8UVwkvHilekDXg2ItmVDQ=="
 }
