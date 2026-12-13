@@ -1,6 +1,6 @@
 {
   "channel": "stable",
-  "release_tag": "pisopulse-client-0.4.114-server-2.0.22-build-0.84",
-  "published_at": "2026-12-12T12:17:51Z",
-  "notes": "PisoPulse Stable release from source commit 84b76c3306a8382fb9550094aa1f07c22204d92d."
+  "release_tag": "pisopulse-client-0.4.120-server-2.0.22-build-0.89",
+  "published_at": "2026-12-13T14:56:10Z",
+  "notes": "PisoPulse Stable release from source commit ffbd8bf80ac6770fcd9230ca68d2022edc7f9e0c."
 }
