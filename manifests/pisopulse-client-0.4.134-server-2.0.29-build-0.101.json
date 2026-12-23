@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "product_id": "pisopulse-release",
+  "release_tag": "pisopulse-client-0.4.134-server-2.0.29-build-0.101",
+  "channel": "stable",
+  "source_commit": "50933b7c66e6e4c148b99f7c770a488a25da8e98",
+  "published_at": "2026-12-22T07:17:24Z",
+  "release_notes": "PisoPulse Stable release",
+  "selected_targets": [
+    "client",
+    "server"
+  ],
+  "packages": [
+    {
+      "package_type": "client-ota",
+      "product_id": "piso-pulse-client",
+      "version": "0.4.134",
+      "build": "0.4.134",
+      "platform": "windows",
+      "architecture": "x64",
+      "filename": "Pisonet.Client.0.4.134.exe",
+      "download_url": "https://github.com/kenpachi1315/shutdowntimer-release/releases/download/pisopulse-client-0.4.134-server-2.0.29-build-0.101/Pisonet.Client.0.4.134.exe",
+      "size": 12124672,
+      "sha256": "fea8a312ab4739f72e883462a991716f38b82844a5c595190c6943b6cfdc2442",
+      "minimum_server_version": "2.0.29",
+      "minimum_server_build": "0.101"
+    }
+  ],
+  "server": {
+    "version": "2.0.29",
+    "build": "0.101"
+  },
+  "signature": "El0YRwASoedFUKOgFNLPsDhwLfck1f+5gP2nbn5J9go0aEn+Mlq00MymRo3T/aQ5jTai8OyeiNs5yFg0F1azBQ=="
+}
