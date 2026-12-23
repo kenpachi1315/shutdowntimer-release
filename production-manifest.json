@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "product_id": "piso-pulse-server",
-  "version": "2.0.22",
-  "build": "0.89",
-  "archive": "PisoPulseServer_0.89.zip",
-  "archive_size": 100034532,
-  "archive_sha256": "e7425b0cede0b061ad436abf17ebe31f78f4b1428d855c7393d28154d1005851",
+  "version": "2.0.29",
+  "build": "0.101",
+  "archive": "PisoPulseServer_0.101.zip",
+  "archive_size": 108976055,
+  "archive_sha256": "77c2534c83219dfc92aea5237aba9e5a69cdf49e4f7f301c8a3d6ebf11da1be4",
   "files": [
     {
       "path": "PisoPulseServer.exe",
-      "size": 38662656,
-      "sha256": "84328c3f61a771e2145108ca2126971f7f1abf25e8c4305d2c3b1b5c1adb283c"
+      "size": 32521216,
+      "sha256": "31444dfcb21166783511fbf99836b34c66ad3856e2454066bad55b12d4b23058"
     },
     {
       "path": "PisoPulseService.exe",
@@ -119,8 +119,8 @@
     },
     {
       "path": "docs/ADMIN_ACCOUNT_RECOVERY.md",
-      "size": 2919,
-      "sha256": "0ac60588177c4d409573edb2dafdc5a757c3b678229c433a94c555cd39803676"
+      "size": 4951,
+      "sha256": "23dc14a595e64cd5e914cc19b15c6d13cfa97712e8d203a7d21707a8595311d9"
     },
     {
       "path": "imageio_ffmpeg/binaries/README.md",
@@ -229,8 +229,8 @@
     },
     {
       "path": "production-build.json",
-      "size": 277,
-      "sha256": "86c4fc0775ea3a4135f0b7c0f0cda98fc452e9da0c79f456a83527cc7a4fe545"
+      "size": 345,
+      "sha256": "c2493bc3ba74d1829287207ac1fec15354dd866dd951792134b9a45283d95c35"
     },
     {
       "path": "pyexpat.pyd",
@@ -248,14 +248,19 @@
       "sha256": "9a0e3435aaa680d868150f87ab3e388ad2eebc22f87e036155c7b4eda8cd2120"
     },
     {
+      "path": "resources/cacert.pem",
+      "size": 223646,
+      "sha256": "bb92c6ac31c92f4f553bffd6bf093db02c858c23e111b0b4df9bafa3fdbe00d1"
+    },
+    {
       "path": "resources/piso-pulse-icon.svg",
       "size": 1544,
       "sha256": "ad2854bda743b3f0df0275700df9c7102f7907316559e0f7ac76727193f4a55b"
     },
     {
       "path": "resources/update-public-key.pem",
-      "size": 113,
-      "sha256": "6db7f439daef55a1a5bb6fd62cb4739ded93ba991bebf67714f435f53f3e6507"
+      "size": 116,
+      "sha256": "218a617bdfeecdba8633f2dd8bf5ee2466dc51a12f4850738afabdf4279d7dd8"
     },
     {
       "path": "select.pyd",
@@ -269,8 +274,8 @@
     },
     {
       "path": "tools/admin-recovery/PisoPulseAdminRecovery.exe",
-      "size": 10493952,
-      "sha256": "ca9e8c8cd49a182d114ef0e1937b13d73bd7c99ac38e74083176bbbad4d409b5"
+      "size": 9797120,
+      "sha256": "bc18d94e29c7fafe5e3b7fbe30d698aa882781f4314f1eb7581403ab0ad9e3fa"
     },
     {
       "path": "tools/admin-recovery/_bz2.pyd",
@@ -374,6 +379,96 @@
     },
     {
       "path": "tools/admin-recovery/vcruntime140_1.dll",
+      "size": 49776,
+      "sha256": "6a99bc0128e0c7d6cbbf615fcc26909565e17d4ca3451b97f8987f9c6acbc6c8"
+    },
+    {
+      "path": "tools/mail-enrollment/PisoPulseMailEnrollment.exe",
+      "size": 9540096,
+      "sha256": "5b2f7eda1bd16a1dba9a379f86d6cfa28ab851dffe1bf3d697fdda5acfe5b0a3"
+    },
+    {
+      "path": "tools/mail-enrollment/_bz2.pyd",
+      "size": 86896,
+      "sha256": "65f610646d10d5babea080e060d244b546ec52c54012e5e937dc72dcc2e2e7bc"
+    },
+    {
+      "path": "tools/mail-enrollment/_cffi_backend.pyd",
+      "size": 181248,
+      "sha256": "9af5e4f68a41f26b726f2e9424f9d58a4f5666189f6a48be95f406b257102aec"
+    },
+    {
+      "path": "tools/mail-enrollment/_decimal.pyd",
+      "size": 262000,
+      "sha256": "aeacfead2befcc0768063a037bb64bd32109ae09cb144e5f571b04dd7965db9d"
+    },
+    {
+      "path": "tools/mail-enrollment/_hashlib.pyd",
+      "size": 68976,
+      "sha256": "03d233dbace599168eaffec823de6ed7beec8c2a4ebfe9b8a3d8e042a59af3ba"
+    },
+    {
+      "path": "tools/mail-enrollment/_lzma.pyd",
+      "size": 161136,
+      "sha256": "e3deecc1f59a3b811c608861decd84de1e8df8bafd5e2b39188861318c5a38cf"
+    },
+    {
+      "path": "tools/mail-enrollment/_socket.pyd",
+      "size": 85496,
+      "sha256": "3efa4636cf9e350856f6927d67a4c2564bf9bd2758a00bbf17d3aece5b60016d"
+    },
+    {
+      "path": "tools/mail-enrollment/_ssl.pyd",
+      "size": 179432,
+      "sha256": "0bc527d2dbc50009f43b2ed5d5982c4f63f4b647647ffa9eda612dcda80f6040"
+    },
+    {
+      "path": "tools/mail-enrollment/_wmi.pyd",
+      "size": 40304,
+      "sha256": "a980f1e7a29842bd946863fc2693fbeb555a9dc0f9e1630dfed9a2fcdef3ece2"
+    },
+    {
+      "path": "tools/mail-enrollment/cryptography/hazmat/bindings/_rust.pyd",
+      "size": 8978944,
+      "sha256": "1c7882b8faf818b6f0008b14278421dccbada57d38e89f1fe22de8d482d4542c"
+    },
+    {
+      "path": "tools/mail-enrollment/libcrypto-3.dll",
+      "size": 5231472,
+      "sha256": "ccfffddcd3defb8d899026298af9af43bc186130f8483d77e97c93233d5f27d7"
+    },
+    {
+      "path": "tools/mail-enrollment/libssl-3.dll",
+      "size": 794992,
+      "sha256": "007142039f04d04e0ed607bda53de095e5bc6a8a10d26ecedde94ea7d2d7eefe"
+    },
+    {
+      "path": "tools/mail-enrollment/python3.dll",
+      "size": 70376,
+      "sha256": "fb975a606e7fbf74f64260e3f60c3490b4f74a183c0926fd6ed1ac4c52ac7b1c"
+    },
+    {
+      "path": "tools/mail-enrollment/python312.dll",
+      "size": 6945272,
+      "sha256": "9a0e3435aaa680d868150f87ab3e388ad2eebc22f87e036155c7b4eda8cd2120"
+    },
+    {
+      "path": "tools/mail-enrollment/select.pyd",
+      "size": 33136,
+      "sha256": "d4d7181b11db0bd22a6cd5cda6f8583d1f5c77615fd0a6ca33350619d6e0438a"
+    },
+    {
+      "path": "tools/mail-enrollment/unicodedata.pyd",
+      "size": 1140592,
+      "sha256": "208ee1cd3cbad0828433ca7246b05be2b1ff5569983d27d296c0b38888585488"
+    },
+    {
+      "path": "tools/mail-enrollment/vcruntime140.dll",
+      "size": 120400,
+      "sha256": "052ad6a20d375957e82aa6a3c441ea548d89be0981516ca7eb306e063d5027f4"
+    },
+    {
+      "path": "tools/mail-enrollment/vcruntime140_1.dll",
       "size": 49776,
       "sha256": "6a99bc0128e0c7d6cbbf615fcc26909565e17d4ca3451b97f8987f9c6acbc6c8"
     },
@@ -3419,38 +3514,68 @@
     },
     {
       "path": "web/admin_messaging.js",
-      "size": 30944,
-      "sha256": "7482349d4750deaa9dbc549b0c529c8afc1e759fc4c84bd6cbd3b4d899db907f"
+      "size": 34583,
+      "sha256": "d3310c923f62cfabb1f0de189fc990dda59b6d3c5371e83022a248cd98d25bad"
     },
     {
       "path": "web/admin_shell.css",
-      "size": 32745,
-      "sha256": "317788d8a1eef5ce5d49bbc767d3b8e25ecc553f9686d14570ea94fbee1fd72b"
+      "size": 44865,
+      "sha256": "2ed2abfe1a5c37f1ee725d3eed4b5cf5a853529ded68b408b55be62f838d3189"
     },
     {
       "path": "web/admin_shell.js",
-      "size": 15669,
-      "sha256": "489f11ae5482071b96e3c3792bcc88b3079377e0c4b6adda39b7f870f38c7941"
+      "size": 21085,
+      "sha256": "3872972002e37bb3dff7cef561d247fc253901177a87d266fda805cd3c6230ed"
     },
     {
       "path": "web/admin_v2.html",
-      "size": 613206,
-      "sha256": "3f293267d8759ed70bbf87a424fb3e391d7aa7326d4ee0e50d02d466b86cbb8f"
+      "size": 638330,
+      "sha256": "9b4e75fd1d1beb3eedc7bd864308889bc5768c758d4598bd48c107fdbef4ac94"
+    },
+    {
+      "path": "web/appearance_preview.js",
+      "size": 7104,
+      "sha256": "a5c0f08c3a844634b45cb2e1941804f70c805cb1f6f1c2eaf42031cad29228b9"
+    },
+    {
+      "path": "web/client.css",
+      "size": 114433,
+      "sha256": "949d90edaf266aaedf6402a31fb963de10cbfac4812d5ef85919f0a2e152c55b"
+    },
+    {
+      "path": "web/client_appearance.js",
+      "size": 3007,
+      "sha256": "4576bfb33cb4cf3c4d9c0471b9fc09ca79aca068295229f9416647e43d3fd5f0"
+    },
+    {
+      "path": "web/client_themes.css",
+      "size": 13238,
+      "sha256": "4399fcd98f14043eed584ab99c7add351963514893c884cdf9e36fa26960f434"
     },
     {
       "path": "web/customer_chat.css",
-      "size": 2206,
-      "sha256": "d7d1ee60f741960476d52dfb8a24f2377246e4efa38efb8f1b99ef8b5b6de947"
+      "size": 2843,
+      "sha256": "2da48247d377d455ca0bed5e745ff16c0d258f9339e24ac374c82884c0c86d0d"
     },
     {
       "path": "web/customer_chat.html",
-      "size": 1479,
-      "sha256": "56b99b106b90e0ead3f353dd60157baef74a2145ab0d8ffd2f57393c893f9ed7"
+      "size": 1531,
+      "sha256": "8bd5f1650c944dd483a0449286f8772373a86ce12702c01d668291373c4a7538"
     },
     {
       "path": "web/customer_chat.js",
-      "size": 7028,
-      "sha256": "9a72f938179a97688f6f3f847de2f8ce6976a09289b67b5c2b48215b9be375cc"
+      "size": 7117,
+      "sha256": "614516905b36bf196811e4cdef9934b150afc1a0bf2075b6761f54cca9ff5aca"
+    },
+    {
+      "path": "web/cyber_hud.css",
+      "size": 70507,
+      "sha256": "298376fd0e862b4de50c64af724399d1f8de353e16e5c529acc2bffeca942c69"
+    },
+    {
+      "path": "web/cyber_wallpaper.jpg",
+      "size": 16777,
+      "sha256": "d67fcf3fbc6a4b800ed6c1b539429f3e54c997b2dcbbcc8c56c199ca94b7d896"
     },
     {
       "path": "web/financial_ledger.js",
@@ -3458,14 +3583,44 @@
       "sha256": "0679494d951a1eb4dbc3ec6bc50fd17d3d2af54e18160f403089c9ea2f314467"
     },
     {
+      "path": "web/game_browser.css",
+      "size": 3574,
+      "sha256": "0e1229af8e9adcb54545c1851c5845c69c70c7233a90e1b6d787247b3b6dabca"
+    },
+    {
+      "path": "web/game_browser.js",
+      "size": 6483,
+      "sha256": "9a2e522a61213a622b680043fec6c43a4bd0ba66f6bad606203d486251e442cc"
+    },
+    {
+      "path": "web/games.html",
+      "size": 1922,
+      "sha256": "9ab78995873f5aeda8862a36a2c4c065456ed5cd0d5ebcd42f4252489a09974c"
+    },
+    {
+      "path": "web/insert_coin.js",
+      "size": 24770,
+      "sha256": "d02d3a622e52fa98ff02afad43645060881e670ac1719504e2cba16c71076a3a"
+    },
+    {
       "path": "web/layout_studio.js",
-      "size": 12867,
-      "sha256": "4eb5135953fad5270926ddab0d0d977110999bbd48e51dc1699de8602a3c7da8"
+      "size": 13410,
+      "sha256": "4d058bd793b06cf996d3c54a7285144b21caa0c370b5ee915ea02be03d7a598b"
     },
     {
       "path": "web/pisopulse_studio.html",
-      "size": 93159,
-      "sha256": "5c4cbedecdc2a6a3a000dc3f40306ea8fd52e7ba8fd7c515a1e4fa3f28de9f1e"
+      "size": 95915,
+      "sha256": "00907fd2a4da566cd5c8a11c1e4ce3844f7041515456d599d3368ee541431523"
+    },
+    {
+      "path": "web/redeem_rates.js",
+      "size": 10932,
+      "sha256": "7bbdb51cb6e940e98c7ffb19170ebe678c9b5847ec72b6e1c6bc89a9785ee0ea"
+    },
+    {
+      "path": "web/seasonal_effects.css",
+      "size": 1394,
+      "sha256": "28bcf1374e7f2b0bcdc0295ed9e9f7f549d7e0256ab51446abd6fdd245b65f54"
     },
     {
       "path": "web/seasonal_renderer.js",
@@ -3473,9 +3628,14 @@
       "sha256": "d7fdf9e9866236d5a71be7d191979921d44041a3249324f04b25e57abd87d5d7"
     },
     {
+      "path": "web/session_timer.css",
+      "size": 13775,
+      "sha256": "98f2a8ac2ea3a4a9e4e09d1e42d3478ff9bd260df6b21bc696b7c70619419c8c"
+    },
+    {
       "path": "web/session_timer.js",
-      "size": 26251,
-      "sha256": "984e22e06fab083003037a9fe3404b36a890bc155bf06652bf3e5c719bddfb89"
+      "size": 26257,
+      "sha256": "0d8c964def9cb2c6dfc25552530dba3b6b69c3913e6742870f81486054d3746a"
     },
     {
       "path": "web/shop_messaging.css",
@@ -3498,7 +3658,7 @@
       "sha256": "a096d8e05fd8cd48a86519a0aa6f8f0c8195df4b46f908c3d620b0d3a779e79f"
     }
   ],
-  "archive_url": "https://github.com/kenpachi1315/shutdowntimer-release/releases/download/pisopulse-client-0.4.120-server-2.0.22-build-0.89/PisoPulseServer_0.89.zip",
-  "release_tag": "pisopulse-client-0.4.120-server-2.0.22-build-0.89",
-  "signature": "2TnDUkvTsu8BRWNjprQ1hBHFUtvsEf5+rpejhDkNdgijrwZ78ABsFy1tHFfSMUe7jiKlMwvKmH3YTJYk0flOBw=="
+  "archive_url": "https://github.com/kenpachi1315/shutdowntimer-release/releases/download/pisopulse-client-0.4.134-server-2.0.29-build-0.101/PisoPulseServer_0.101.zip",
+  "release_tag": "pisopulse-client-0.4.134-server-2.0.29-build-0.101",
+  "signature": "S83h3v0XYGYjvn+X5E2Droy8x6+1PHlovsLkRsnGV53F5K05njx7rNADwlZ6j8JWoM+zSfSFPN1ni43WoVK8Cw=="
 }
